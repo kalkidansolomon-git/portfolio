@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+    <title>Kalkidan Solomon | Front-End Developer Portfolio</title>
+    <!-- Google Fonts & Font Awesome -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;14..32,400;14..32,600;14..32,700;14..32,800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="dark">
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="#home" class="nav-logo">kal<span>luku</span></a>
+            <button class="hamburger" id="hamburgerBtn">
+                <i class="fas fa-bars"></i>
+            </button>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact" class="nav-cta">Say Hi!</a></li>
+                <li><button class="theme-toggle" id="themeToggle"><i class="fas fa-sun"></i> <span>light</span></button></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Home Section -->
+    <section id="home">
+        <div class="hero">
+            <div class="hero-content">
+                <span class="hero-badge"><i class="fas fa-code"></i> Front-End Developer</span>
+                <h1>Hey, this is <span>Kalkidan!</span></h1>
+                <p>I'm a passionate front-end developer specializing in transforming design concepts into seamless and interactive web experiences using HTML, CSS, JavaScript, and modern frameworks.</p>
+                <div class="hero-buttons">
+                    <a href="#projects" class="btn btn-primary">View Projects</a>
+                    <a href="#contact" class="btn btn-outline">Let's Connect</a>
+                </div>
+            </div>
+            <div class="hero-image">
+                <div class="avatar">
+                    <img src="kalkidan solomon.jpg" alt="Kalkidan Solomon" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                    <i class="fas fa-user-astronaut" style="display: none;"></i>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about">
+        <h2 class="section-title">About Me</h2>
+        <div class="about-grid">
+            <div class="about-text">
+                <p>I'm Kalkidan Solomon, a dedicated front-end developer with a keen eye for design and a passion for creating beautiful, responsive web applications. I believe that great code should be both functional and elegant.</p>
+                <p>My journey in web development started with curiosity about how websites work, and it quickly turned into a lifelong passion. I love solving complex problems and turning ideas into reality through clean, efficient code.</p>
+                <p>When I'm not coding, I enjoy exploring new technologies, contributing to open-source projects, and mentoring aspiring developers. I'm always eager to learn and take on new challenges that push my creative boundaries.</p>
+            </div>
+            <div class="about-info">
+                <div class="info-item">
+                    <span class="info-label"><i class="fas fa-user"></i> Name:</span>
+                    <span class="info-value">Kalkidan Solomon</span>
+                </div>
+                <div class="info-item">
+                    <span class="info-label"><i class="fas fa-map-marker-alt"></i> Location:</span>
+                    <span class="info-value">Addis Ababa, Ethiopia</span>
+                </div>
+                <div class="info-item">
+                    <span class="info-label"><i class="fas fa-calendar"></i> Experience:</span>
+                    <span class="info-value">1+ Years</span>
+                </div>
+                <div class="info-item">
+                    <span class="info-label"><i class="fas fa-globe"></i> Languages:</span>
+                    <span class="info-value">English, Amharic</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills">
+        <h2 class="section-title">Technical Skills</h2>
+        <div class="skills-grid">
+            <div class="skill-category">
+                <h3><i class="fas fa-code"></i> Front-End Core</h3>
+                <div class="skill-items">
+                    <span class="skill-tag">HTML5</span>
+                    <span class="skill-tag">CSS3</span>
+                    <span class="skill-tag">JavaScript (ES6+)</span>
+                </div>
+            </div>
+            <div class="skill-category">
+                <h3><i class="fas fa-paint-brush"></i> Styling & UI</h3>
+                <div class="skill-items">
+                    <span class="skill-tag">Figma</span>
+                    <span class="skill-tag">Responsive Design</span>
+                </div>
+            </div>
+            <div class="skill-category">
+                <h3><i class="fas fa-tools"></i> Tools & Others</h3>
+                <div class="skill-items">
+                    <span class="skill-tag">Git & GitHub</span>
+                    <span class="skill-tag">VS Code</span>
+                    <span class="skill-tag">Responsive Design</span>
+                    <span class="skill-tag">Kali Linux</span>
+                    <span class="skill-tag">Cyber Security Student</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section - Fixed with Proper Images -->
+    <section id="projects">
+        <h2 class="section-title">Featured Projects</h2>
+        <div class="projects-grid">
+            <div class="project-card">
+                <div class="project-img">
+                    <img src="nexamind ai.jpg" alt="NexaMind AI">
+                </div>
+                <div class="project-content">
+                    <h3>NexaMind AI</h3>
+                    <p>An intelligent conversation assistant that analyzes context and generates appropriate responses in multiple tones. Features real-time sentiment analysis and smart suggestions.</p>
+                </div>
+            </div>
+            <div class="project-card">
+                <div class="project-img">
+                    <img src="worksync.jpg" alt="WorkSync Pro">
+                </div>
+                <div class="project-content">
+                    <h3>WorkSync Pro</h3>
+                    <p>Productivity management platform with task tracking, focus sessions, and detailed analytics. Includes team dashboards and performance visualization tools.</p>
+                </div>
+            </div>
+            <div class="project-card">
+                <div class="project-img">
+                    <img src="urbanchart.jpg" alt="UrbanCart">
+                </div>
+                <div class="project-content">
+                    <h3>UrbanCart</h3>
+                    <p>Modern e-commerce platform with seamless checkout, product filtering, and real-time inventory management. Optimized for performance and user experience.</p>
+                </div>
+            </div>
+            <div class="project-card">
+                <div class="project-img">
+                    <img src="streamhub.jpg" alt="StreamHub">
+                </div>
+                <div class="project-content">
+                    <h3>StreamHub Live</h3>
+                    <p>Live streaming platform with chat integration, user authentication, and real-time notifications. Built for content creators and community engagement.</p>
+                </div>
+            </div>
+            <div class="project-card">
+                <div class="project-img">
+                    <img src="analytic.png" alt="Analytix Dashboard">
+                </div>
+                <div class="project-content">
+                    <h3>Analytix Dashboard</h3>
+                    <p>Interactive analytics dashboard with customizable widgets, data visualization, and export features. Perfect for business intelligence and reporting.</p>
+                </div>
+            </div>
+            <div class="project-card">
+                <div class="project-img">
+                    <img src="taskflow.jpg" alt="TaskFlow">
+                </div>
+                <div class="project-content">
+                    <h3>TaskFlow Manager</h3>
+                    <p>Collaborative task management tool with drag-and-drop boards, deadline tracking, and team collaboration features. Boost productivity and organization.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact">
+        <h2 class="section-title">Let's Connect</h2>
+        <div class="contact-container">
+            <form id="contactForm">
+                <div class="form-group">
+                    <input type="text" id="name" placeholder="Your Name" required>
+                </div>
+                <div class="form-group">
+                    <input type="email" id="email" placeholder="Your Email" required>
+                </div>
+                <div class="form-group">
+                    <textarea id="message" placeholder="Your Message" required></textarea>
+                </div>
+                <button type="submit" class="contact-btn">Send Message <i class="fas fa-paper-plane"></i></button>
+            </form>
+        </div>
+    </section>
+
+     <!-- FOOTER SECTION -->
+    <footer class="footer">
+        <p>&copy; 2026 Kalkidan Solomon. Crafted with <i class="fas fa-heart"></i> for the love of front-end development.</p>
+        <p style="margin-top: 0.5rem; font-size: 0.75rem;">
+            <i class="fab fa-github"></i> GitHub | 
+            <i class="fab fa-linkedin"></i> LinkedIn | 
+            <i class="fab fa-twitter"></i> Twitter
+        </p>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>
